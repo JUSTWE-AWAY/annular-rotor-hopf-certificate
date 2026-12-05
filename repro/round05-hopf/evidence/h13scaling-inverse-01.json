@@ -1,0 +1,54 @@
+{
+  "classification": "RIGOROUS_HIGH_SCALING_MIXED_GRAM_INTEGRATION",
+  "odd": true,
+  "s": "594021/1048576",
+  "omega_lower": "7973277/1000000",
+  "design_sha256": "d7d8a848541ebc30ab9ecace6e8825f639f290906f188637fb6b93ccf3cef85c",
+  "core_sha256": "c5d4f836204b61d74ecfb4ecb30d6de0f72a19320b4734ee15a39ef0cb87772c",
+  "anchor_sha256": "cc25992be99a69fb5c4affcd2bd4863f64911615bf459d880ca98e2e93c7acc9",
+  "shards": [
+    {
+      "range": [
+        0,
+        96
+      ],
+      "status_sha256": "4e627eb9aacbffd9ff1c9d927210f2582412d8d34e8322bb1985bb6ad144b8c6",
+      "gram_sha256": "a9a20d7f990d30e1492b6eb17fc560623136743f96821fd73523d5abafffa62a"
+    },
+    {
+      "range": [
+        96,
+        208
+      ],
+      "status_sha256": "22a283cd2bb9ce3add38b66f13eefefe7a1ad6f85a0b75bbe453a3175d2aaffc",
+      "gram_sha256": "4296fb2ba0dbd847df398a1ad6ec0869c8bfdca6beebcdbe1b8b6edb05f0b8d7"
+    },
+    {
+      "range": [
+        208,
+        433
+      ],
+      "status_sha256": "9adbd9ff355222639690ff6f6e321b43d0620651222d11cd2545d6a7f77bdd57",
+      "gram_sha256": "ba1aeb4a72422ecf80687749df9ae4bf18d3f438b0ef6a2f80e69c35fdd26799"
+    }
+  ],
+  "mass_psd": {
+    "op_input_radius": 1.270491664380306e-19,
+    "hermitian_roundoff": 2.838884715982607e-19,
+    "factor_roundoff": 7.819565303416706e-16,
+    "factor_residual_frobenius": 1.592393191380732e-20,
+    "total_error": 7.826672803832192e-16
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_ALL_HIGH_FREQUENCIES_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "1799951/200000000",
+    "b": "267290580287093689252363909634918397362070531/15731751690645169450451468288000000000000000000",
+    "g": "15842909859236583/1048576000000000000",
+    "K": "105235479/100000000",
+    "endpoint_mass_mixed_upper": "427599/100000000",
+    "endpoint_full_correction_upper": "99457/25000000",
+    "c": "4449/1000000",
+    "inverse_ceiling": 237,
+    "determinant_slack": "879946546391158517799226944283360075578899871/71507962230205315683870310400000000000000000000000000"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "classification": "RIGOROUS_CONTINUOUS_RANK_ONE_STABILIZED_ODD_INVERSE_ON_TRUE_STEADY_BRANCH_BOX",
+  "s_interval": [
+    "3/8",
+    "11/16"
+  ],
+  "lambda_real_abs_upper": "1/2500",
+  "lambda_imag_center": "6133/10000",
+  "lambda_imag_radius": "3/10000",
+  "core_lower": "17042649333/1000000000000",
+  "tail_lower": "8456447673/500000000000",
+  "mixed_upper": "10948130139/500000000000",
+  "test_norm_upper": "27788559/10000000",
+  "coercivity": "301/50000",
+  "determinant_slack": "207012079545544897/250000000000000000000000",
+  "approximate_base_inverse_ceiling": "462",
+  "true_base_energy_difference_upper": "11463752381971/1000000000000000000",
+  "true_base_perturbation_defect": "7944380400705903/125000000000000000",
+  "true_stabilized_inverse_ceiling": 494,
+  "mass_cross_upper": "14407347281769689/50000000000000000",
+  "base_parameter_mixed_lipschitz_upper": "26357115739/1000000000000",
+  "design_sha256": "66e0e165b66e4ee3289f13c472c6d4785367f28e9f54b6ea6bf5c7e221f6f7f4"
+}

@@ -1,0 +1,25 @@
+{
+  "classification": "EXACT_PARAMETER_UNIFORM_CONTRACTION_GATE",
+  "reference_sha256": "19e432e8048b2ab65000dcf9488e3f4e2e1de81b8c5f7a1c91f08db8674a8e1a",
+  "energy_square_lower_decimal": "64.71588308938554",
+  "energy_square_upper_decimal": "64.77476924324303",
+  "energy_square_upper_ceiling": "6561/100",
+  "energy_upper": "81/10",
+  "reference_inverse_ceiling": "180",
+  "frozen_residual_upper": "903125555063/1000000000000000000",
+  "nonlinearity_ceiling": "21/5",
+  "viscosity_radius": "1/10000000",
+  "uniform_ball_radius": "1/2000",
+  "uniform_self_map_bound": "24868579995567/50000000000000000",
+  "uniform_contraction_upper": "378009/500000",
+  "Re_range_closed": [
+    "1540000000/20000077",
+    "1540000000/19999923"
+  ],
+  "Re_range_display": [
+    76.99970355114132,
+    77.00029645114134
+  ],
+  "state_inverse_upper": "90000000/121991",
+  "elapsed_seconds": 2.0109999999995125
+}

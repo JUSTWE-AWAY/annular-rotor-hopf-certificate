@@ -1,0 +1,46 @@
+{
+  "classification": "VERIFIED_FINITE_BERNSTEIN_CORE_FOR_ALL_HIGH_FREQUENCIES",
+  "odd": false,
+  "s": "594021/1048576",
+  "omega_lower": "613329/125000",
+  "design_sha256": "c33079459000dc3c7bbe0152a06b754eaf6965961dedda7c0e07d36039d0235f",
+  "rows": [
+    {
+      "bernstein": "t0",
+      "lower": "10999787/1000000000",
+      "target": 0.011,
+      "PSD": {
+        "op_input_radius": 1.9156141477135923e-07,
+        "hermitian_roundoff": 4.951236963519387e-15,
+        "factor_roundoff": 1.1095098416078951e-08,
+        "factor_residual_frobenius": 1.8723846986044557e-16,
+        "total_error": 2.026565225863152e-07
+      }
+    },
+    {
+      "bernstein": "midBernstein",
+      "lower": "3749941/250000000",
+      "target": 0.015,
+      "PSD": {
+        "op_input_radius": 2.135771644359125e-07,
+        "hermitian_roundoff": 4.950018716971852e-15,
+        "factor_roundoff": 8.108910080538104e-09,
+        "factor_residual_frobenius": 1.8669982264474684e-16,
+        "total_error": 2.2168608366473513e-07
+      }
+    },
+    {
+      "bernstein": "t1",
+      "lower": "9499871/500000000",
+      "target": 0.019,
+      "PSD": {
+        "op_input_radius": 2.3559291238446072e-07,
+        "hermitian_roundoff": 4.949289173617239e-15,
+        "factor_roundoff": 5.122721744997253e-09,
+        "factor_residual_frobenius": 9.892658224302051e-17,
+        "total_error": 2.407156429487031e-07
+      }
+    }
+  ],
+  "uniform_core_lower": "10999787/1000000000"
+}

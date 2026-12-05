@@ -1,0 +1,68 @@
+{
+  "classification": "VERIFIED_FINITE_DEFLECTED_ODD_TEST_MAP_NOT_CONTINUOUS_INVERSE_OR_EIGENVALUE",
+  "s": "9/16",
+  "nu": "59/2288",
+  "omega": "6133/10000",
+  "alpha_witness": "3/100",
+  "rank": 40,
+  "finite_pencil_interval_operator_error": 2.1676276875982434e-07,
+  "deflected_operator_interval_error": 2.1676277672881362e-07,
+  "gram_defect_upper": 9.033239078251902e-07,
+  "core_energy_lower": "19499159/1000000000",
+  "core_energy_display": 0.019499159073558554,
+  "test_map_norm_upper": "7345077/1953125",
+  "test_map_euclidean_upper": 3.760676026116094,
+  "test_correction_euclidean_upper": 2.7606760261160934,
+  "U_upper": 1.000999503444395,
+  "Z_upper": 2.7579194761003665,
+  "U_cert": {
+    "squared_trial": 1.0020000000000016,
+    "margin_lower": -5.895923071987961e-09,
+    "psd": {
+      "op_input_radius": 5.895827506488857e-09,
+      "hermitian_roundoff": 3.370400129845772e-17,
+      "factor_roundoff": 9.549694368677324e-14,
+      "factor_residual_frobenius": 1.1474117277283062e-18,
+      "total_error": 5.89592307198796e-09
+    }
+  },
+  "Z_cert": {
+    "squared_trial": 7.606119834411321,
+    "margin_lower": -2.2423954043125283e-09,
+    "psd": {
+      "op_input_radius": 1.8943001394975215e-09,
+      "hermitian_roundoff": 1.2457164462185582e-13,
+      "factor_roundoff": 3.4783976014290246e-10,
+      "factor_residual_frobenius": 6.361382859030709e-15,
+      "total_error": 2.242395404312528e-09
+    }
+  },
+  "finite_psd": {
+    "op_input_radius": 8.183834179661875e-07,
+    "hermitian_roundoff": 5.0477695102841616e-15,
+    "factor_roundoff": 4.9289578117478544e-09,
+    "factor_residual_frobenius": 1.1290830526425522e-16,
+    "total_error": 8.233123848627466e-07
+  },
+  "trials": [
+    [
+      0.0195,
+      0.019499176687615135
+    ]
+  ],
+  "raw_transform_norm_gross_upper": 19.133511201167767,
+  "witness_sha256": "66e0e165b66e4ee3289f13c472c6d4785367f28e9f54b6ea6bf5c7e221f6f7f4",
+  "floating_smallest_singular_display": 0.000104818053714243,
+  "floating_deflated_chi_display": [
+    0.0034817700451543754,
+    -8.604228440844963e-16
+  ],
+  "floating_primal_residual": 3.341405640539308e-15,
+  "floating_adjoint_residual": 8.38124712204163e-14,
+  "floating_response_norms": [
+    0.996518229954846,
+    33.21727433182816
+  ],
+  "layout_sha256": "fda71ef71d7a3abaa769e96d4960f21e249e6b5b22ad5f02dedb02c334613161",
+  "elapsed_seconds": 66.37242098618299
+}

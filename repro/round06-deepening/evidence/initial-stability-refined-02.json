@@ -1,0 +1,29 @@
+{
+  "classification": "RIGOROUS_EXPLICIT_INITIAL_CONTINUOUS_STABILITY_INTERVAL",
+  "residual_upper": "5296527/1000000",
+  "viscosity_lower": "326/25",
+  "Re_upper": "25/163",
+  "steady_energy_radius": "1081/1000",
+  "real_stokes_production_upper": "18/5",
+  "mass_upper": "4406611/1000000",
+  "Newton_self_map_slack": "49/312500",
+  "Newton_contraction_upper": "22701/23600",
+  "full_energy_margin": "1477/500",
+  "forcing_polynomial": {
+    "(1, 0)": "1032",
+    "(3, 0)": "-1040",
+    "(1, 1)": "33800",
+    "(5, 0)": "8"
+  },
+  "norm_squared_polynomial_in_log8": {
+    "0": "243692647296/5",
+    "1": "-248067123200/3",
+    "2": "36558080000"
+  },
+  "display": {
+    "residual": 5.296527,
+    "viscosity_lower": 13.04,
+    "Re_upper": 0.15337423312883436,
+    "radius": 1.081
+  }
+}

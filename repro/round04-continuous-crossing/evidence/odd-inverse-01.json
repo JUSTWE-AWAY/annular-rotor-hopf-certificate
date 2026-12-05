@@ -1,0 +1,134 @@
+{
+  "classification": "VALIDATED_COMPLEX_ODD_CONTINUOUS_MIXED_GRAM_INTEGRATION",
+  "s": "9/16",
+  "omega": "6133/10000",
+  "design_sha256": "66e0e165b66e4ee3289f13c472c6d4785367f28e9f54b6ea6bf5c7e221f6f7f4",
+  "shards": [
+    {
+      "range": [
+        0,
+        24
+      ],
+      "rows": 7191,
+      "status_sha256": "b8cd06bb92d49f865c5d40cdc6c5fac1b3eff87e9576cbfa086b68673db3aebb",
+      "gram_sha256": "f3587f333429332db6c29d597b6f7f2a42ed14504108a5587d9d63b86345c8b2"
+    },
+    {
+      "range": [
+        24,
+        48
+      ],
+      "rows": 3547,
+      "status_sha256": "2eecb2e3f829e2a108f28d1e6f575d15bce3a2b1cdd6adadf340fa3719d0d34a",
+      "gram_sha256": "ee4be77b9921a50150bd23777cbfca62138fb7cf133545813060b4a178f0e56b"
+    },
+    {
+      "range": [
+        48,
+        80
+      ],
+      "rows": 1641,
+      "status_sha256": "4ee58ddc06b0ef8c9ce3f53267514df0f16f9df9402e6a75823c7ab52db868ce",
+      "gram_sha256": "24eb3f9ee252576ce6e8536c453bb9075ae8631ddf4a5fe8d1e690f26d2a4492"
+    },
+    {
+      "range": [
+        80,
+        112
+      ],
+      "rows": 1490,
+      "status_sha256": "dec4017633ea3821d3e65faec3ce70f8ac373e95aa011b165f10d6afc97722bd",
+      "gram_sha256": "92257ca59502f82c4689f8ed891f056e2f3df4c937d79e38c639eb3fbce3a73f"
+    },
+    {
+      "range": [
+        112,
+        160
+      ],
+      "rows": 2837,
+      "status_sha256": "b2639cb60d431c976e738a780aa88c0543d1170ccff38b9e819120ab819500f6",
+      "gram_sha256": "11c3040f1e5f93f0b8b1dd89c3b9c751624c3bd71b3b2044a3ba3f3d48c64be6"
+    },
+    {
+      "range": [
+        160,
+        208
+      ],
+      "rows": 3592,
+      "status_sha256": "a9509d2002e65a52be4a3cc3b774ee25c202b3fdee91b9e22ebcb02fe2966945",
+      "gram_sha256": "73f7e82bb2d96b3555358b4170b051055d464182ecb47fe63714fb13a775a711"
+    },
+    {
+      "range": [
+        208,
+        272
+      ],
+      "rows": 5969,
+      "status_sha256": "052577fccd09bab36e39ec1a602d8adc40519fa5b285936c79b1b6acb1ecdbde",
+      "gram_sha256": "8103d7c6d90b408d599fde4649c3c9fcf30ce00641e1e303109811930a854d72"
+    },
+    {
+      "range": [
+        272,
+        336
+      ],
+      "rows": 6728,
+      "status_sha256": "70044ae53a7a5878b66af7f68f6673966ebb5f1d415884d5f66db1d249972066",
+      "gram_sha256": "6869142e0f6a42eecc880a643d1650ef1019ecdc9cc94dec7847b40fed57f7ff"
+    },
+    {
+      "range": [
+        336,
+        433
+      ],
+      "rows": 10449,
+      "status_sha256": "bc4e66dedc7d60174df93c216b5f1ec8a662dd261b4f6316e5b7e0e2c6f5d630",
+      "gram_sha256": "5d6834a1de8c3e52b53ba9329ff7fd11a866d5577274fdbc96704e4f91550146"
+    }
+  ],
+  "raw_gram_operator_error": 9.695073875266211e-13,
+  "raw_linear_map_error": 9.240305881336003e-09,
+  "high_analytic_error": 8.873646111614532e-32,
+  "transform_operator_error": 1.600926643507493e-13,
+  "augmented_transform_norm": 19.15967773453167,
+  "squared_trial": 0.0002664882423188556,
+  "psd_lower_of_trial_minus_Gram": -2.034307392016498e-10,
+  "gram_psd": {
+    "op_input_radius": 1.6011000163147798e-13,
+    "hermitian_roundoff": 5.104410290368955e-17,
+    "factor_roundoff": 2.0327052096345436e-10,
+    "factor_residual_frobenius": 6.148358029870839e-18,
+    "total_error": 2.0343073920164976e-10
+  },
+  "continuous_mixed_energy_upper": 0.016324669142960876,
+  "K_certificate": {
+    "W_QR_residual": 1.5156163839819825e-10,
+    "Q_gram_defect": 1.179161996391531e-08,
+    "U_error_to_orthonormal_coordinates": 7.472831441699216e-08,
+    "Z_error_to_orthonormal_coordinates": 4.2423122224303603e-08,
+    "small_K_norm": 2.778853096334091,
+    "small_norm_certificate": {
+      "squared_trial": 7.722024529565389,
+      "margin_lower": -1.4401746438003887e-09,
+      "psd": {
+        "op_input_radius": 2.1718402169748193e-10,
+        "hermitian_roundoff": 1.577512973992245e-13,
+        "factor_roundoff": 1.2226678657985426e-09,
+        "factor_residual_frobenius": 7.253709564954659e-15,
+        "total_error": 1.4401746438003885e-09
+      }
+    },
+    "K_euclidean_upper": 2.778853344921369
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_RANK_ONE_STABILIZED_ODD_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "19499159/1000000000",
+    "b": "1699283/100000000",
+    "g": "163247/10000000",
+    "c": "499/50000",
+    "K": "27788559/10000000",
+    "determinant_slack": "13228628747/25000000000000000",
+    "inverse_ceiling": 279
+  },
+  "elapsed_seconds": 42.62119315844029
+}

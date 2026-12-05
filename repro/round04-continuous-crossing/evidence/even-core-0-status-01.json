@@ -1,0 +1,19 @@
+{
+  "classification": "VERIFIED_FINITE_SAME_TEST_MAP_AT_BERNSTEIN_PARAMETER_COEFFICIENT",
+  "j": 0,
+  "nu": "2/77",
+  "deviation_status_sha256": "f89e24f5c919684d777257e5f0157c6742903113b4676ee071869ebacebb55e5",
+  "old_sha256": "0e8798ee0e443ea23b47e4c10f832bc5af1c70984ca6de45292ea9e4ca0eb4a4",
+  "pre_response_sha256": "1995b568ceb730e9503a0140e4953aed56b2d625d626373e4e05dbc9ff2933f0",
+  "tries": [
+    [
+      0.0195,
+      0.019499697898854477,
+      3.021011455183149e-07
+    ]
+  ],
+  "euclidean_core_lower": 0.019499697898854477,
+  "energy_core_lower": "121873/6250000",
+  "energy_core_lower_display": 0.01949968,
+  "elapsed_seconds": 26.62872218899429
+}

@@ -1,0 +1,22 @@
+{
+  "classification": "INDEPENDENT_EXACT_REFINED_CRITICAL_RECTANGLE_AUDIT_PASS",
+  "coarse": "b8babad2e37bf3c81b38adf804f29c5b3d4e74f1de23b082afaaf3f1e9371814",
+  "refined": "46dae132694db0518fd81550fbb270617ab6a52d96d4e87bed37f24d70f34940",
+  "unique": "bbc76a89ce3304eab94c54eb1791b77f9dc1f330ad3641891459be4ee6e3cb9a",
+  "refined_inside_coarse": true,
+  "same_root_by_coarse_uniqueness": true,
+  "Re_open": [
+    "77.5633213",
+    "77.5633414"
+  ],
+  "omega_open": [
+    ".6133288014",
+    ".6133288555"
+  ],
+  "degree_error_upper": "3074/10000000000000",
+  "degree_boundary_lower": "3408/10000000000000",
+  "primal_energy_error_upper": "35/1000000",
+  "adjoint_energy_error_upper": "68/1000000",
+  "s_slope_lower": "1479/1000000",
+  "jacobian_error_upper": "6/1000"
+}

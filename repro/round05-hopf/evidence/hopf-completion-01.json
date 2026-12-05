@@ -1,0 +1,84 @@
+{
+  "classification": "ALL_CONTINUOUS_ALTERNATING_HARMONIC_AND_NONDEGENERATE_CUBIC_GATES_PASS",
+  "sources": {
+    "critical": "46dae132694db0518fd81550fbb270617ab6a52d96d4e87bed37f24d70f34940",
+    "cubic": "84658179d359a9b61bce1a2ce203bfdde28f0706b5b3574f741dcb3e946b4796",
+    "finite": "6cb7cab486c1c60a75bf5867cbbd7bf6b869f09fa7e7b4bcae76bf0fa1caea71",
+    "high": "b37130b539299f294b12e7f6f6d537b6bf7063af69f7506336108a3c53e7b691"
+  },
+  "finite_harmonics_covered": [
+    {
+      "n": 2,
+      "odd": false,
+      "inverse_ceiling": 311
+    },
+    {
+      "n": 3,
+      "odd": true,
+      "inverse_ceiling": 215
+    },
+    {
+      "n": 4,
+      "odd": false,
+      "inverse_ceiling": 122
+    },
+    {
+      "n": 5,
+      "odd": true,
+      "inverse_ceiling": 139
+    },
+    {
+      "n": 6,
+      "odd": false,
+      "inverse_ceiling": 96
+    },
+    {
+      "n": 7,
+      "odd": true,
+      "inverse_ceiling": 119
+    },
+    {
+      "n": 8,
+      "odd": false,
+      "inverse_ceiling": 87
+    },
+    {
+      "n": 9,
+      "odd": true,
+      "inverse_ceiling": 108
+    }
+  ],
+  "high_parity_rows": [
+    {
+      "odd": false,
+      "source_sha256": "d66d6e7cf476571e0bbaee09d78b7d863dd04df39e51ac56c498f0b5dde1f44e",
+      "frequency_lower": "613329/125000",
+      "first_covered_harmonic": 10,
+      "approximate_inverse_ceiling": "137",
+      "defect_upper": "26201735913479809066924098564148722090981319903997461871675902927/1887179331821739821968406054502420696105222144000000000000000000000",
+      "true_uniform_inverse_ceiling": 139
+    },
+    {
+      "odd": true,
+      "source_sha256": "fe228612298d6756227e46e208ab0e6fd341ca4fd5f41125b988e12fef79868b",
+      "frequency_lower": "5519961/1000000",
+      "first_covered_harmonic": 11,
+      "approximate_inverse_ceiling": "954",
+      "defect_upper": "4344143909373815381529320823335629475901897853252819408338340527/31452988863695663699473434241707011601753702400000000000000000000",
+      "true_uniform_inverse_ceiling": 1107
+    }
+  ],
+  "uniform_noncritical_graph_energy_inverse_ceiling": 1107,
+  "ell1_open": [
+    "-0.002584",
+    "-0.002027"
+  ],
+  "true_full_fundamental_simple_via_even_inverse": true,
+  "time_periodic_implication": "round05-hopf/proof/01-nonlinear-periodic-reduction.md",
+  "not_claimed": [
+    "absence of other imaginary frequencies outside alternating harmonics",
+    "first instability",
+    "orbital stability of periodic orbit",
+    "end-to-end Lean PDE"
+  ]
+}

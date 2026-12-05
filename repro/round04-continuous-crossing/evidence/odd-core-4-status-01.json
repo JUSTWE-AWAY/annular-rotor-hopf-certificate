@@ -1,0 +1,23 @@
+{
+  "classification": "VERIFIED_FINITE_ODD_STABILIZED_TEST_CORE_BERNSTEIN_COEFFICIENT",
+  "j": 4,
+  "s": "1",
+  "omega": "6133/10000",
+  "core_energy_lower": "19499159/1000000000",
+  "design_sha256": "66e0e165b66e4ee3289f13c472c6d4785367f28e9f54b6ea6bf5c7e221f6f7f4",
+  "normalized_delta_sha256": "f3763ad5bdffb60f63e1662a652b563d97617af6603e9ca3637bdfcbb7a6000c",
+  "trials": [
+    [
+      0.0195,
+      0.019499177129568286
+    ]
+  ],
+  "PSD": {
+    "op_input_radius": 8.180527793011908e-07,
+    "hermitian_roundoff": 5.020348957769113e-15,
+    "factor_roundoff": 4.817643377563278e-09,
+    "factor_residual_frobenius": 1.1282275064102246e-16,
+    "total_error": 8.228704317118424e-07
+  },
+  "elapsed_seconds": 39.14535082876682
+}

@@ -1,0 +1,39 @@
+{
+  "classification": "RIGOROUS_SMOOTH_PAIR_SCALAR_RESIDUAL_AND_EXACT_EVEN_BASE_ERROR_FUNCTIONAL",
+  "s": "9/16",
+  "witness_sha256": "4346d147b0683ef5bddab9c18638c0bb54f2913a6d95338c3ba1607e94ac9336",
+  "path_sha256": "da60f3a84107f019f2cb3acc02e8a540eef35eaba205f0025b37fc91eb029be4",
+  "base_sensitivity_dual_upper": "115323493541/25000000000000",
+  "base_sensitivity_square_components": [
+    "343334911501331698264100067289/100000000000000000000000000000000000",
+    "334003477219623241410193486497/100000000000000000000000000000000000"
+  ],
+  "scalar_residual_real_interval": [
+    "-11/250000000000000000",
+    "-43/1000000000000000000"
+  ],
+  "scalar_residual_imag_interval": [
+    "3/125000000000000000",
+    "1/40000000000000000"
+  ],
+  "scalar_residual_abs_upper": "51/1000000000000000000",
+  "parameter_derivative_numerator_real_interval": [
+    "-4807463373801/125000000000000000",
+    "-38459706990407/1000000000000000000"
+  ],
+  "parameter_derivative_numerator_imag_interval": [
+    "-5337424375933/250000000000000000",
+    "-21349697503731/1000000000000000000"
+  ],
+  "parameter_derivative_numerator_abs_upper": "2199408241601/50000000000000000",
+  "energy_pair_real_interval": [
+    "14033143195854161/250000000000000000",
+    "11226514556683329/200000000000000000"
+  ],
+  "energy_pair_imag_interval": [
+    "770849809369239/1000000000000000000",
+    "19271245234231/25000000000000000"
+  ],
+  "log_bits": 2500,
+  "elapsed_seconds": 1187.2674786439165
+}

@@ -1,0 +1,11 @@
+{
+  "classification": "RIGOROUS_GLOBAL_ENERGY_CURVATURE_UPPER_OF_QUARTIC_WITNESS",
+  "path_sha256": "da60f3a84107f019f2cb3acc02e8a540eef35eaba205f0025b37fc91eb029be4",
+  "second_derivative_bernstein_energy_upper": [
+    "1237428156327/1000000000000000",
+    "628569406697/500000000000000",
+    "1277696814287/1000000000000000"
+  ],
+  "second_derivative_energy_upper": "1277696814287/1000000000000000",
+  "elapsed_seconds": 16.076417700000093
+}

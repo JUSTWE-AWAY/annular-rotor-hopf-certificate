@@ -1,0 +1,22 @@
+{
+  "classification": "RIGOROUS_REFINED_CONTINUOUS_STEADY_AND_PARAMETER_DERIVATIVE_ERRORS",
+  "s_interval": [
+    "3/8",
+    "11/16"
+  ],
+  "Re_interval": [
+    "16016/207",
+    "96096/1237"
+  ],
+  "old_inverse_ceiling": "326",
+  "old_to_refined_energy_upper": "4013855003/500000000000000",
+  "refined_original_inverse_ceiling": "334",
+  "refined_uniform_residual_upper": "10236370173/1000000000000000000",
+  "refined_steady_radius": "3436042375971/1000000000000000000",
+  "refined_contraction_upper": "12050200612530297/1250000000000000000",
+  "true_to_old_energy_upper": "11463752381971/1000000000000000000",
+  "true_even_derivative_inverse_upper": "168625577631087/500000000000",
+  "refined_path_derivative_energy_upper": "14677216719539/250000000000000",
+  "uniform_residual_parameter_derivative_upper": "136135438009/1000000000000000000",
+  "true_minus_refined_parameter_derivative_energy_upper": "617769698111/1000000000000000"
+}

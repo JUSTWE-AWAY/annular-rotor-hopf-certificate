@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint."
+type: software
+title: "Certified supercritical oscillatory bifurcation in annular flow with a torsional rotor (reproduction sources)"
+authors:
+  - family-names: Yan
+    given-names: Zefei
+version: 1.0.0
+license: Apache-2.0
+repository-code: https://github.com/JUSTWE-AWAY/annular-rotor-hopf-certificate
+preferred-citation:
+  type: unpublished
+  title: "Certified supercritical oscillatory bifurcation in annular flow with a torsional rotor"
+  authors:
+    - family-names: Yan
+      given-names: Zefei
+  doi: 10.5281/zenodo.24857260

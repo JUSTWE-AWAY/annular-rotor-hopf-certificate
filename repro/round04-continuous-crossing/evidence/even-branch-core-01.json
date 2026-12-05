@@ -1,0 +1,28 @@
+{
+  "classification": "RIGOROUS_UNIFORM_ORIGINAL_EVEN_INVERSE_AND_STEADY_BALL",
+  "s_interval": [
+    "1/2",
+    "5/8"
+  ],
+  "Re_interval": [
+    "12012/155",
+    "48048/619"
+  ],
+  "Re_display": [
+    77.49677419354839,
+    77.62197092084007
+  ],
+  "core_lower": "481007/25000000",
+  "tail_lower": "847833/50000000",
+  "mixed_upper": "530253/25000000",
+  "coercivity": "743/100000",
+  "determinant_slack": "113061153/625000000000000",
+  "test_norm_upper": "2251/1000",
+  "original_inverse_ceiling": "303",
+  "uniform_residual_upper": "428277316563/1000000000000000000",
+  "nonlinear_upper": "21/5",
+  "steady_radius": "129768026918589/500000000000000000",
+  "contraction_upper": "825713955282981807/1250000000000000000",
+  "strict_self_map": true,
+  "energy_derivative_inverse_at_true_state_upper": "378750000000000000000/424286044717018193"
+}

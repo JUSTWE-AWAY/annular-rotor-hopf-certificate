@@ -1,0 +1,54 @@
+{
+  "classification": "RIGOROUS_HIGH_SCALING_MIXED_GRAM_INTEGRATION",
+  "odd": true,
+  "s": "594021/1048576",
+  "omega_lower": "5519961/1000000",
+  "design_sha256": "23d43429a9b8dc5815b0013b76cbbe86a1160e32f14e5c3d682e83b89cc575ee",
+  "core_sha256": "63f52697cbd170efe732a8ce4f64e399d091696a89fe0c7d4680692f819b0e36",
+  "anchor_sha256": "586c72a185c05780148356ebeb4fd200367fff42b1af121ef7cf6ed5a477c6dc",
+  "shards": [
+    {
+      "range": [
+        0,
+        96
+      ],
+      "status_sha256": "4bf15626842e959052ee539924805b8d81d5333b449ba3c0ef045e341213454e",
+      "gram_sha256": "3f772b03237e8f0c3811bde9f6597818971e1c29b490fd074a4358fd76f3b305"
+    },
+    {
+      "range": [
+        96,
+        208
+      ],
+      "status_sha256": "909b94fa89b432db692bc37f0539f8191807380000bb377669766fac7f33b267",
+      "gram_sha256": "fe533a9d80f3c904d97e6a05e9900b8c927718023dd579c7bcb827e7d1f9347f"
+    },
+    {
+      "range": [
+        208,
+        433
+      ],
+      "status_sha256": "af24c2c82594e348c5edb06b48ace45db98ade21573e765eeeca9815e5283127",
+      "gram_sha256": "8bd3ed879c81744a913b8c9312010a035992aa55d0b970f8052332028783fc69"
+    }
+  ],
+  "mass_psd": {
+    "op_input_radius": 1.521891450888564e-19,
+    "hermitian_roundoff": 3.407041684716873e-19,
+    "factor_roundoff": 9.390034382180161e-16,
+    "factor_residual_frobenius": 2.0275523141725925e-20,
+    "total_error": 9.398573112231907e-16
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_ALL_HIGH_FREQUENCIES_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "624969/125000000",
+    "b": "267290580287093689252363909634918397362070531/15731751690645169450451468288000000000000000000",
+    "g": "16270917610916583/1048576000000000000",
+    "K": "22693887/20000000",
+    "endpoint_mass_mixed_upper": "468417/100000000",
+    "endpoint_full_correction_upper": "50227/12500000",
+    "c": "119/100000",
+    "inverse_ceiling": 954,
+    "determinant_slack": "1009633363977321979819248765091524296891226289/491617240332661545326608384000000000000000000000000000"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "classification": "FLOATING_PHASE_COERCIVITY_SIZING_NOT_PROOF",
+  "parity": "even",
+  "cases": [
+    {
+      "gamma": 0.02,
+      "delta": 0.0,
+      "omega": 4.0,
+      "tail_sizing_lower": 0.01322151328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.0,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.01322151328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.0,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.01322151328671329,
+      "core_cholesky_target_floating": 0.005
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.0,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.01322151328671329,
+      "core_cholesky_target_floating": 0.014
+    },
+    {
+      "gamma": 0.035,
+      "delta": 0.0,
+      "omega": 4.0,
+      "tail_sizing_lower": 0.01036836328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.035,
+      "delta": 0.0,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.01036836328671329,
+      "core_cholesky_target_floating": 0.005
+    },
+    {
+      "gamma": 0.035,
+      "delta": 0.0,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.01036836328671329,
+      "core_cholesky_target_floating": 0.014
+    },
+    {
+      "gamma": 0.05,
+      "delta": 0.0,
+      "omega": 4.0,
+      "tail_sizing_lower": 0.00751521328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.05,
+      "delta": 0.0,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.00751521328671329,
+      "core_cholesky_target_floating": 0.014
+    },
+    {
+      "gamma": 0.07,
+      "delta": 0.0,
+      "omega": 4.0,
+      "tail_sizing_lower": 0.0037110132867132894,
+      "core_cholesky_target_floating": 0.005
+    },
+    {
+      "gamma": 0.07,
+      "delta": 0.0,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.0037110132867132894,
+      "core_cholesky_target_floating": 0.018
+    }
+  ],
+  "elapsed_seconds": 49.49141244124621
+}

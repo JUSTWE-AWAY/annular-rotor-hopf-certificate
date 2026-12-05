@@ -1,0 +1,75 @@
+{
+  "classification": "EXACT_WEIGHTED_P_TO_Q_MIXED_BASE_DEVIATION_BOUNDS",
+  "rows": [
+    {
+      "multiplication_square_upper": {
+        "strain_even": "151167/500000000000000000",
+        "strain_odd": "38293/125000000000000000",
+        "gradient_even": "201637/125000000000000000",
+        "gradient_odd": "815239/500000000000000000"
+      },
+      "transport_square_upper": "7523/200000000000000000",
+      "production_upper": "144255175737/1000000000000000000",
+      "mass_upper": "18923104244761631/1000000000000000000",
+      "even_mixed_delta_upper": "4076057/1000000000000",
+      "even_mixed_delta_display": 4.076056963945684e-06,
+      "j": 0
+    },
+    {
+      "multiplication_square_upper": {
+        "strain_even": "39183998599/125000000000000000",
+        "strain_odd": "618479001977/1000000000000000000",
+        "gradient_even": "657832613643/500000000000000000",
+        "gradient_odd": "1292070216249/500000000000000000"
+      },
+      "transport_square_upper": "6283779703/250000000000000000",
+      "production_upper": "60409994289333/1000000000000000000",
+      "mass_upper": "18923104244761631/1000000000000000000",
+      "even_mixed_delta_upper": "943496309/250000000000",
+      "even_mixed_delta_display": 0.0037739852350471897,
+      "j": 1
+    },
+    {
+      "multiplication_square_upper": {
+        "strain_even": "630874616839/500000000000000000",
+        "strain_odd": "311167978099/125000000000000000",
+        "gradient_even": "5295663054189/1000000000000000000",
+        "gradient_odd": "2600377771201/250000000000000000"
+      },
+      "transport_square_upper": "101100721041/1000000000000000000",
+      "production_upper": "60685902276979/500000000000000000",
+      "mass_upper": "18923104244761631/1000000000000000000",
+      "even_mixed_delta_upper": "7571373971/1000000000000",
+      "even_mixed_delta_display": 0.007571373970634889,
+      "j": 2
+    },
+    {
+      "multiplication_square_upper": {
+        "strain_even": "2857409767761/1000000000000000000",
+        "strain_odd": "140918592361/25000000000000000",
+        "gradient_even": "1499121549977/125000000000000000",
+        "gradient_odd": "11776975998997/500000000000000000"
+      },
+      "transport_square_upper": "114376193611/500000000000000000",
+      "production_upper": "182932628124757/1000000000000000000",
+      "mass_upper": "18923104244761631/1000000000000000000",
+      "even_mixed_delta_upper": "11393575613/1000000000000",
+      "even_mixed_delta_display": 0.011393575612824815,
+      "j": 3
+    },
+    {
+      "multiplication_square_upper": {
+        "strain_even": "1278349076039/250000000000000000",
+        "strain_odd": "1260688638977/125000000000000000",
+        "gradient_even": "10731045228249/500000000000000000",
+        "gradient_odd": "42146135281109/1000000000000000000"
+      },
+      "transport_square_upper": "204483362077/500000000000000000",
+      "production_upper": "61276265758377/250000000000000000",
+      "mass_upper": "18923104244761631/1000000000000000000",
+      "even_mixed_delta_upper": "3810249163/250000000000",
+      "even_mixed_delta_display": 0.015240996651094442,
+      "j": 4
+    }
+  ]
+}

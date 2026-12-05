@@ -1,0 +1,54 @@
+{
+  "classification": "RIGOROUS_THIN_HARMONIC_TRIANGLE_INTEGRATION",
+  "odd": false,
+  "s": "594021/1048576",
+  "omega": "613329/125000",
+  "design_sha256": "c33079459000dc3c7bbe0152a06b754eaf6965961dedda7c0e07d36039d0235f",
+  "symmetric_sha256": "0ff98285bd2cc167afba32e9f7f9c598a4d73b658837212fb321b557595b4107",
+  "shards": [
+    {
+      "range": [
+        1,
+        96
+      ],
+      "status_sha256": "05246ade7a8ac2903dc3434211a00ddbd30940001fb4c021edf1c12acc9cc390",
+      "gram_sha256": "a903b098138198cfc3fa025d89b01286db2d4cde8d4f2f23d8d8771b95534c5e"
+    },
+    {
+      "range": [
+        96,
+        208
+      ],
+      "status_sha256": "3b27ea8b22ca1d0ccaa7ea07ad7d8a2afd68e6065e94599eb7ff90f6c4b8e167",
+      "gram_sha256": "a9478c85cbfc7071fb4ca5d5d59d0c6fb9ed0b18b83661f8bb2d2e7f94c25f75"
+    },
+    {
+      "range": [
+        208,
+        433
+      ],
+      "status_sha256": "c26a927262832658fd040920b92c9bf1836be4395a6bf70d26b7a2915804ef98",
+      "gram_sha256": "e1b0749b143a1ebeb74eceab3a14aaabaa8df15b91b210eb3da7a5c124c491f2"
+    }
+  ],
+  "psd": {
+    "op_input_radius": 1.0706530809675019e-20,
+    "hermitian_roundoff": 2.1231346307684095e-20,
+    "factor_roundoff": 4.729832605941884e-17,
+    "factor_residual_frobenius": 1.1265119894831734e-21,
+    "total_error": 4.735262179483338e-17
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_HARMONIC_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "3899933/200000000",
+    "b": "267290580287093689252363909634918397362070531/15731751690645169450451468288000000000000000000",
+    "g": "8851476950436583/1048576000000000000",
+    "K": "58823169/50000000",
+    "symmetric_anchor_upper": "354419/50000000",
+    "correction_upper": "24951/20000000",
+    "base_symmetric_change_upper": "110620814756583/1048576000000000000",
+    "c": "173/12500",
+    "inverse_ceiling": 86,
+    "determinant_slack": "4704214394198904333670715026182937153964945893/71507962230205315683870310400000000000000000000000000"
+  }
+}

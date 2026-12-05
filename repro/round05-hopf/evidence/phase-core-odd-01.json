@@ -1,0 +1,19 @@
+{
+  "classification": "VERIFIED_FINITE_SCALAR_PHASE_COERCIVITY_CORE",
+  "odd": true,
+  "s": "594021/1048576",
+  "omega": "26",
+  "gamma": "1/64",
+  "layout_sha256": "fda71ef71d7a3abaa769e96d4960f21e249e6b5b22ad5f02dedb02c334613161",
+  "energy_core_lower": "7999879/500000000",
+  "gram_defect_upper": 9.033239078251902e-07,
+  "raw_transform_norm_gross_upper": 19.133511201167767,
+  "core_PSD": {
+    "op_input_radius": 2.167438538876023e-07,
+    "hermitian_roundoff": 8.377015826116025e-15,
+    "factor_roundoff": 1.0355787453123761e-08,
+    "factor_residual_frobenius": 6.228366464531302e-16,
+    "total_error": 2.2709965861779094e-07
+  },
+  "target": 0.016
+}

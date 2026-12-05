@@ -1,0 +1,9 @@
+{
+  "classification": "RIGOROUS_CONTINUOUS_FIXED_VECTOR_PARAMETER_DERIVATIVE_ACTION",
+  "s": "9/16",
+  "which": "primal",
+  "path_sha256": "da60f3a84107f019f2cb3acc02e8a540eef35eaba205f0025b37fc91eb029be4",
+  "witness_sha256": "4346d147b0683ef5bddab9c18638c0bb54f2913a6d95338c3ba1607e94ac9336",
+  "action_dual_upper": "542952695791/1000000000000000",
+  "elapsed_seconds": 1227.0032038157806
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "INDEPENDENT_EXACT_CRITICAL_SCALAR_AUDIT_PASS",
+  "source_sha256": "b8babad2e37bf3c81b38adf804f29c5b3d4e74f1de23b082afaaf3f1e9371814",
+  "simple_open_Re_interval": [
+    "775623/10000",
+    "193911/2500"
+  ],
+  "simple_open_frequency_interval": [
+    "15333153/25000000",
+    "61333153/100000000"
+  ],
+  "strict_real_slope_wrt_Re_lower": "1/1000",
+  "degree_error_upper": "2131/100000000000",
+  "degree_boundary_lower": "3408/100000000000",
+  "derivative_ratio_error_upper": "47/100000"
+}

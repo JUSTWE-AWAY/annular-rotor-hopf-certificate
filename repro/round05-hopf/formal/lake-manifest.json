@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "fsi_round05_hopf_arithmetic",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

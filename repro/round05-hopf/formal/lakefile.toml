@@ -1,0 +1,6 @@
+name = "fsi_round05_hopf_arithmetic"
+version = "0.1.0"
+defaultTargets = ["Round05"]
+
+[[lean_lib]]
+name = "Round05"

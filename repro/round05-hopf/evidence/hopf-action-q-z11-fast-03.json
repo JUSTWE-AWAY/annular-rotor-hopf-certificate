@@ -1,0 +1,9 @@
+{
+  "classification": "RIGOROUS_FIXED_SMOOTH_HOPF_VARIATION_DUAL_ACTION",
+  "action": "q-z11",
+  "s": "594021/1048576",
+  "witness_sha256": "3c3df1291b14c5d5d62265ece1931f4b39827c6ee9c359814a1f8130691290d9",
+  "correction_sha256": "f04a0f65b6372b7f4a255165e9e5223891f5f6be700f9f25ef7ee24d93508a3f",
+  "dual_norm_upper": "253288033263/250000000000000",
+  "elapsed_seconds": 326.984288983047
+}

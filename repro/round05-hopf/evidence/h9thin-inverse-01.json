@@ -1,0 +1,54 @@
+{
+  "classification": "RIGOROUS_THIN_HARMONIC_TRIANGLE_INTEGRATION",
+  "odd": true,
+  "s": "594021/1048576",
+  "omega": "5519961/1000000",
+  "design_sha256": "23d43429a9b8dc5815b0013b76cbbe86a1160e32f14e5c3d682e83b89cc575ee",
+  "symmetric_sha256": "09ba1bf6b5fded5fb89b7baa06293b6657dc7499ff9280d95e8a2922f4f2d7ca",
+  "shards": [
+    {
+      "range": [
+        0,
+        96
+      ],
+      "status_sha256": "5b4b38af67d57e57690e25ee8342c5329b3d8436124725d170f20d98a2672430",
+      "gram_sha256": "1223665863f599056d23b51835c23b2c7dce9f77e8e4a1c69813e0834d877b6b"
+    },
+    {
+      "range": [
+        96,
+        208
+      ],
+      "status_sha256": "8e92adcd8455cf079e70b4309dee55c64a2e638708042298e462bd971e6a941e",
+      "gram_sha256": "0beaed5812b426a64b86b25c244b8def74d3ef22a9de043f0cbd4e545808415e"
+    },
+    {
+      "range": [
+        208,
+        433
+      ],
+      "status_sha256": "a2296acb710b6e2f9bc7ba46a1b5f8d2741d81415df10a6507eb708d5f4aeff1",
+      "gram_sha256": "679c656fb7c8f96e0b88ba24221c21d84060e3b3a8b5cb828c52c95134e4d3e0"
+    }
+  ],
+  "psd": {
+    "op_input_radius": 1.1343403657882061e-19,
+    "hermitian_roundoff": 2.5032674721215263e-19,
+    "factor_roundoff": 6.869571802081951e-16,
+    "factor_residual_frobenius": 1.5063696410414947e-20,
+    "total_error": 6.87586331435609e-16
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_HARMONIC_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "19499621/1000000000",
+    "b": "267290580287093689252363909634918397362070531/15731751690645169450451468288000000000000000000",
+    "g": "15572555509156583/1048576000000000000",
+    "K": "22693887/20000000",
+    "symmetric_anchor_upper": "1072749/100000000",
+    "correction_upper": "50227/12500000",
+    "base_symmetric_change_upper": "110620814756583/1048576000000000000",
+    "c": "1071/100000",
+    "inverse_ceiling": 106,
+    "determinant_slack": "1010294123241948793955691696400530226579462950751/3932937922661292362612867072000000000000000000000000000"
+  }
+}

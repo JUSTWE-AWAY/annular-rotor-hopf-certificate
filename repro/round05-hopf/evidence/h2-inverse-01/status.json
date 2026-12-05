@@ -1,0 +1,104 @@
+{
+  "classification": "RIGOROUS_EVEN_HARMONIC_MIXED_GRAM_INTEGRATION",
+  "s": "9/16",
+  "omega": "6133/5000",
+  "design_sha256": "916b76799e41b2bb5cc5012ba6a22aa372898211d0f66aefd49d71c3d812850f",
+  "shards": [
+    {
+      "range": [
+        1,
+        24
+      ],
+      "status_sha256": "441b7755c85ec8c04231c151a0ec4b7df4d4cb8671f3aa993dec9ce8ccb767ee",
+      "gram_sha256": "091171ae49e6f47b3b7a140a9abcd4d10d28b0985f09d30dddc2e9e1733ada65"
+    },
+    {
+      "range": [
+        24,
+        48
+      ],
+      "status_sha256": "3b2bc6f2c085696ec1144126aa194793eeb775194b2a1a91b223ef376ec80ce9",
+      "gram_sha256": "94091f9edc1d81da30b131607c0227329cf81d6c8035e2dcd70e916243affcbb"
+    },
+    {
+      "range": [
+        48,
+        80
+      ],
+      "status_sha256": "19462d98de39b8dbbe1c202c5db3fc8e8a08b64678cc9a1e821412dd5574592f",
+      "gram_sha256": "a0d770630194b0ed35f79263a212fddedde158312b988efad0fae07329a6b610"
+    },
+    {
+      "range": [
+        80,
+        112
+      ],
+      "status_sha256": "59f701e8aca43a35ecc58a1aa7cf7df6f727ecb8d1d280cba07aeb094a3cc582",
+      "gram_sha256": "dae65637080c3097e0374fb73976c8c428214a69d08ae3158082a2c6e7b9acf2"
+    },
+    {
+      "range": [
+        112,
+        160
+      ],
+      "status_sha256": "d821a16bb11a23cf8ac069ee163a1c94794652534834e0141084245b0a1486ae",
+      "gram_sha256": "3202d34ff9ed1893ce10733b73595356e17e86e36957eadf4d84ca49a803ddd7"
+    },
+    {
+      "range": [
+        160,
+        208
+      ],
+      "status_sha256": "503aa5908315ca90c33cf509b68b7e3c734d3c79702097409c91d161247388b1",
+      "gram_sha256": "fc9a670e0c37f77a219031d9dbd813beeec2f429874a6e0396984f9d4742ee6b"
+    },
+    {
+      "range": [
+        208,
+        272
+      ],
+      "status_sha256": "b91627b68744dae2f299cb1dabfcafe7e2326a399e6e811dd06013dc9f0deab2",
+      "gram_sha256": "a89e2da2f4ed0c37bf33596d3a809d231cd65bd5ac3234c39fd30ddb2c50f082"
+    },
+    {
+      "range": [
+        272,
+        336
+      ],
+      "status_sha256": "1b58ac0264162cd0c135498b40a751efaca9603b05ee1a3089b8805482195a80",
+      "gram_sha256": "e6722cfb88af2719a08cdd6037bbc8f7609b06cceffa25d3dc0b3c11bddd247f"
+    },
+    {
+      "range": [
+        336,
+        433
+      ],
+      "status_sha256": "84871520d3c66ddcb0d023b491f94477e36f95ef560168a2ca84a2def1d9d05c",
+      "gram_sha256": "78ae5f1faea1a2a326ae9fa5f689b5d65b9ab6987e4d62e63807b3549dc4b717"
+    }
+  ],
+  "raw_gram_error": 6.508467878225302e-13,
+  "raw_linear_error": 2.0766552408201273e-09,
+  "high_analytic_error": 8.474328214735166e-32,
+  "transform_error": 6.7640301613069e-14,
+  "squared_trial": 4.971546778807732e-05,
+  "psd": {
+    "op_input_radius": 6.764360797077535e-14,
+    "hermitian_roundoff": 9.424617429574754e-18,
+    "factor_roundoff": 3.682657696296306e-11,
+    "factor_residual_frobenius": 7.556638336235162e-19,
+    "total_error": 3.689424017583254e-11
+  },
+  "mixed_energy_upper": 0.00705098217282571,
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_EVEN_HARMONIC_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "9749711/500000000",
+    "b": "1699283/100000000",
+    "g": "7051/1000000",
+    "K": "32550103/12500000",
+    "c": "29/2000",
+    "inverse_ceiling": 180,
+    "determinant_slack": "1677944713/12500000000000000"
+  },
+  "elapsed_seconds": 44.10453739017248
+}

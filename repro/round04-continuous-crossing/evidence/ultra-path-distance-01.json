@@ -1,0 +1,28 @@
+{
+  "classification": "EXACT_UNIFORM_ENERGY_DISTANCE_OF_TWO_DYADIC_PARAMETER_PATHS",
+  "old_path_sha256": "da60f3a84107f019f2cb3acc02e8a540eef35eaba205f0025b37fc91eb029be4",
+  "new_path_sha256": "538b3778087866d29392f4d7269f9a37413ca67ea0a96fc0e5583472958a4322",
+  "bernstein_difference_norm_upper": [
+    "18195483/125000000000000",
+    "19009079/125000000000000",
+    "158973551/1000000000000000",
+    "83151127/500000000000000",
+    "87050791/500000000000000"
+  ],
+  "uniform_difference_norm_upper": "87050791/500000000000000",
+  "new_derivative_bernstein_energy_upper": [
+    "1800828189411/31250000000000",
+    "14495472884129/250000000000000",
+    "7292826695671/125000000000000",
+    "14677216719571/250000000000000"
+  ],
+  "new_derivative_energy_upper": "14677216719571/250000000000000",
+  "derivative_difference_bernstein_energy_upper": [
+    "1304079/50000000000000",
+    "6913617/250000000000000",
+    "91783/3125000000000",
+    "7814741/250000000000000"
+  ],
+  "uniform_derivative_difference_energy_upper": "7814741/250000000000000",
+  "elapsed_seconds": 87.10310340000069
+}

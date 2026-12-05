@@ -1,0 +1,33 @@
+{
+  "classification": "VERIFIED_SEPARATE_SYMMETRIC_AND_THIN_CORRECTION_CONTINUOUS_MIXED_NORMS",
+  "odd": false,
+  "design_sha256": "916b76799e41b2bb5cc5012ba6a22aa372898211d0f66aefd49d71c3d812850f",
+  "shard_status_sha256": [
+    "441b7755c85ec8c04231c151a0ec4b7df4d4cb8671f3aa993dec9ce8ccb767ee",
+    "3b2bc6f2c085696ec1144126aa194793eeb775194b2a1a91b223ef376ec80ce9",
+    "19462d98de39b8dbbe1c202c5db3fc8e8a08b64678cc9a1e821412dd5574592f",
+    "59f701e8aca43a35ecc58a1aa7cf7df6f727ecb8d1d280cba07aeb094a3cc582",
+    "d821a16bb11a23cf8ac069ee163a1c94794652534834e0141084245b0a1486ae",
+    "503aa5908315ca90c33cf509b68b7e3c734d3c79702097409c91d161247388b1",
+    "b91627b68744dae2f299cb1dabfcafe7e2326a399e6e811dd06013dc9f0deab2",
+    "1b58ac0264162cd0c135498b40a751efaca9603b05ee1a3089b8805482195a80",
+    "84871520d3c66ddcb0d023b491f94477e36f95ef560168a2ca84a2def1d9d05c"
+  ],
+  "symmetric_upper": "354419/50000000",
+  "fixed_correction_upper": "1322/390625",
+  "sum_upper": "104727/10000000",
+  "symmetric_psd": {
+    "op_input_radius": 6.693251165549461e-14,
+    "hermitian_roundoff": 9.52554628906414e-18,
+    "factor_roundoff": 3.722259904732948e-11,
+    "factor_residual_frobenius": 7.271651394239742e-19,
+    "total_error": 3.728955133724271e-11
+  },
+  "correction_psd": {
+    "op_input_radius": 7.378612729188001e-20,
+    "hermitian_roundoff": 1.6772595803955375e-19,
+    "factor_roundoff": 3.8164506552348233e-16,
+    "factor_residual_frobenius": 8.717786670619188e-21,
+    "total_error": 3.820630213535241e-16
+  }
+}

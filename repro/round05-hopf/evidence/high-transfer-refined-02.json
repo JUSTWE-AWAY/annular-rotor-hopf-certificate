@@ -1,0 +1,29 @@
+{
+  "classification": "RIGOROUS_TRANSFER_OF_UNMODIFIED_ALL_HIGH_FREQUENCY_RESOLVENTS_TO_TRUE_CRITICAL_POINT",
+  "sources": {
+    "critical": "46dae132694db0518fd81550fbb270617ab6a52d96d4e87bed37f24d70f34940",
+    "base": "831558af46452b1f9104073b9b04b8d6b67eb1d62cd4fbbd3dd6ef0994ada807",
+    "base_old": "de39eed054afe07b4bbcc698709afb1ae06dd83c650c1529907f0b2ec7926b25",
+    "distance": "e16e9e4deaf118b4350668499712bcba04ff59338fede7aaf7effa3aaff2aa20"
+  },
+  "rows": [
+    {
+      "odd": false,
+      "source_sha256": "4b6213b4d357bf34574714cb4d5077a417e5290d51213c6159c8db87315ab315",
+      "frequency_lower": "1839987/250000",
+      "first_covered_harmonic": 14,
+      "approximate_inverse_ceiling": "104",
+      "defect_upper": "191253546813721234065139405577727898474316203678813590304203671/18145955113670575211234673600984814385627136000000000000000000000",
+      "true_uniform_inverse_ceiling": 106
+    },
+    {
+      "odd": true,
+      "source_sha256": "0a03c59b99aa4be6597ae5d8b52357ea2f60e2a3ba843a1b20695f1b4e181667",
+      "frequency_lower": "7973277/1000000",
+      "first_covered_harmonic": 15,
+      "approximate_inverse_ceiling": "237",
+      "defect_upper": "2158411124783216447426517893355438544630502706962092662004584287/62905977727391327398946868483414023203507404800000000000000000000",
+      "true_uniform_inverse_ceiling": 246
+    }
+  ]
+}

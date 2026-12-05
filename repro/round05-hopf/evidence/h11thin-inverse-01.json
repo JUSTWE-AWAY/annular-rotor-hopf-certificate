@@ -1,0 +1,54 @@
+{
+  "classification": "RIGOROUS_THIN_HARMONIC_TRIANGLE_INTEGRATION",
+  "odd": true,
+  "s": "594021/1048576",
+  "omega": "6746619/1000000",
+  "design_sha256": "ca5d404d711384be878628180d8eb5501e0fe40c64432fa3fdca312a9174498d",
+  "symmetric_sha256": "09ba1bf6b5fded5fb89b7baa06293b6657dc7499ff9280d95e8a2922f4f2d7ca",
+  "shards": [
+    {
+      "range": [
+        0,
+        96
+      ],
+      "status_sha256": "e929725e484d8018543f91c150f3c2ad0ff01fd27a46a07e0d01f6462b57f5a0",
+      "gram_sha256": "0f90f7bade2c0fa3048410adb95a80051f2f5bf6d741b95f9e6809c3b765fe56"
+    },
+    {
+      "range": [
+        96,
+        208
+      ],
+      "status_sha256": "632c2c1a537c023fb461d976679c711892196819b6678c4a6d63bdda04ce8e38",
+      "gram_sha256": "d7a340f49bc29f8072718dad16d85a5230ccd9f5e428cf1925668f191cf09390"
+    },
+    {
+      "range": [
+        208,
+        433
+      ],
+      "status_sha256": "2731b979ae7439c68023c9f1a7db853aff64a7cd7fd61f02219416288fb913b1",
+      "gram_sha256": "b64d41b4f427f7b66cdb060f53a8c4b10ccbeebc00d7f064d3f58374bd320a2f"
+    }
+  ],
+  "psd": {
+    "op_input_radius": 1.1113452195124052e-19,
+    "hermitian_roundoff": 2.461221119054753e-19,
+    "factor_roundoff": 6.758320244539635e-16,
+    "factor_residual_frobenius": 1.2498876762660553e-20,
+    "total_error": 6.764479020764886e-16
+  },
+  "scalar": {
+    "classification": "CONTINUOUS_UNMODIFIED_HARMONIC_INVERSE_AT_APPROXIMATE_BASE",
+    "a": "19499617/1000000000",
+    "b": "267290580287093689252363909634918397362070531/15731751690645169450451468288000000000000000000",
+    "g": "15533695282596583/1048576000000000000",
+    "K": "108145407/100000000",
+    "symmetric_anchor_upper": "1072749/100000000",
+    "correction_upper": "39811/10000000",
+    "base_symmetric_change_upper": "110620814756583/1048576000000000000",
+    "c": "1073/100000",
+    "inverse_ceiling": 101,
+    "determinant_slack": "598446221149198041968702907048554583865724048627/3932937922661292362612867072000000000000000000000000000"
+  }
+}

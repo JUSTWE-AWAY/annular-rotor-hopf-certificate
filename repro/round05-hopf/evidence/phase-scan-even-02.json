@@ -1,0 +1,700 @@
+{
+  "classification": "FLOATING_PHASE_COERCIVITY_SIZING_NOT_PROOF",
+  "parity": "even",
+  "cases": [
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.01360484328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.013226363286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.012658643286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.011901683286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.01114472328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.010387763286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.6,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.009630803286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.013807600429570435,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.013564291858141862,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.013199329000999006,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.012712711858141863,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.01222609471528472,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.011739477572427577,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.7,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.011252860429570435,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.013959668286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.013817738286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.01360484328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.013320983286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.013037123286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.012753263286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.015,
+      "delta": 0.8,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.01246940328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.012464553286713288,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.01195991328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.011202953286713288,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.010193673286713289,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.009184393286713288,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.008175113286713288,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.6,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.0071658332867132885,
+      "core_cholesky_target_floating": 0.001
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.012734896143856147,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.012410484715284718,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.011923867572427575,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.011275044715284718,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.010626221858141861,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.009977399000999004,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.7,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.009328576143856146,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.012937653286713289,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.012748413286713289,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.01246455328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.01208607328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.011707593286713289,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.011329113286713289,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0.8,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.01095063328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.011324263286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.01069346328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.009747263286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.00848566328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.00722406328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.005962463286713291,
+      "core_cholesky_target_floating": 0.001
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.6,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.00470086328671329,
+      "core_cholesky_target_floating": 0.005
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.011662191858141862,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.011256677572427577,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.010648406143856148,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.009837377572427575,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.009026349000999004,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.008215320429570433,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.7,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.007404291858141862,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.011915638286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.011679088286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.011324263286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.01085116328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.01037806328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.009904963286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.025,
+      "delta": 0.8,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.00943186328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.010183973286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.00942701328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.00829157328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.006777653286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.005263733286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.6,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.0037498132867132905,
+      "core_cholesky_target_floating": 0.005
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.010589487572427576,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.010102870429570433,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.00937294471528472,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.008399710429570434,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.007426476143856148,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.0064532418581418624,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.7,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.005480007572427577,
+      "core_cholesky_target_floating": 0.001
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.01089362328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.010609763286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.010183973286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.00961625328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.009048533286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.00848081328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.03,
+      "delta": 0.8,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.007913093286713292,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.6,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.00790339328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.6,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.00689411328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.6,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.0053801932867132895,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.6,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.0033616332867132896,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.7,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.008444079000999005,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.7,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.007795256143856148,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.7,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.0068220218581418616,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.7,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.005524376143856147,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.7,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.004226730429570433,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 3.0,
+      "tail_sizing_lower": 0.00884959328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 5.0,
+      "tail_sizing_lower": 0.00847111328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 8.0,
+      "tail_sizing_lower": 0.00790339328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 12.0,
+      "tail_sizing_lower": 0.007146433286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 16.0,
+      "tail_sizing_lower": 0.00638947328671329,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 20.0,
+      "tail_sizing_lower": 0.005632513286713291,
+      "core_cholesky_target_floating": null
+    },
+    {
+      "gamma": 0.04,
+      "delta": 0.8,
+      "omega": 24.0,
+      "tail_sizing_lower": 0.004875553286713291,
+      "core_cholesky_target_floating": null
+    }
+  ],
+  "elapsed_seconds": 265.23977343551815
+}
